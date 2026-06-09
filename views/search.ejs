@@ -1,0 +1,25 @@
+<h1>Search Users</h1>
+
+<form>
+
+<input
+name="username">
+
+<button>
+Search
+</button>
+
+</form>
+
+<% users.forEach(user=>{ %>
+
+<a
+href="/profile/<%= user.username %>">
+
+<%= user.username %>
+
+</a>
+
+<br>
+
+<% }) %>

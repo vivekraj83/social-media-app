@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Post Details</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<h1>Post Details</h1>
+
+<div class="card">
+
+    <h3><%= post.username %></h3>
+
+    <p><%= post.content %></p>
+
+    <p>
+        ❤️ <%= post.likes.length %> Likes
+    </p>
+
+</div>
+
+<a href="/">
+    Back to Home
+</a>
+
+</body>
+</html>
